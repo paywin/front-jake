@@ -1,0 +1,25 @@
+import { StyleSheet } from 'react-native';
+
+export default StyleSheet.create({
+  safe: { flex: 1, backgroundColor: '#f5f3ee' },
+  page: { padding: 20, gap: 16, width: '100%', maxWidth: 650, alignSelf: 'center', paddingBottom: 40 },
+  header: { borderBottomWidth: 2, borderColor: '#b78b39', paddingBottom: 16 },
+  title: { fontSize: 26, fontWeight: '700', color: '#3c3020' },
+  subtitle: { fontSize: 15, color: '#6c655b', marginTop: 6, lineHeight: 22 },
+  row: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, alignItems: 'center' },
+  button: { backgroundColor: '#735522', borderRadius: 6, paddingVertical: 12, paddingHorizontal: 16, alignItems: 'center' },
+  buttonText: { color: '#fff', fontWeight: '600', fontSize: 15 },
+  secondary: { backgroundColor: '#e5e0d7' },
+  secondaryText: { color: '#3c3020' },
+  danger: { backgroundColor: '#a33030' },
+  card: { backgroundColor: '#fff', padding: 16, borderRadius: 8, borderWidth: 1, borderColor: '#ded8ce', gap: 12 },
+  itemTitle: { fontSize: 19, fontWeight: '600', color: '#3c3020' },
+  text: { fontSize: 15, color: '#514a40', lineHeight: 22 },
+  label: { fontSize: 15, fontWeight: '600', color: '#3c3020' },
+  input: { borderWidth: 1, borderColor: '#aaa295', borderRadius: 6, padding: 12, fontSize: 16, backgroundColor: '#fff', color: '#30291f' },
+  chip: { borderWidth: 1, borderColor: '#aaa295', borderRadius: 6, padding: 10 },
+  selected: { backgroundColor: '#eee0bd', borderColor: '#735522' },
+  error: { backgroundColor: '#fce5e3', padding: 12, color: '#842323', borderRadius: 6 },
+  notice: { backgroundColor: '#e0efdf', padding: 12, color: '#285b2b', borderRadius: 6 },
+  overlay: { flex: 1, backgroundColor: '#0008', justifyContent: 'center', padding: 24 },
+});
